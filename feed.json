@@ -1,7 +1,7 @@
 {
   "app": "event-cho-feed",
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-10",
   "items": [
     {
       "id": "supergt-2027-r1",
@@ -13,7 +13,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "supergt-2027-r2",
@@ -25,7 +25,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "supergt-2027-r3",
@@ -37,7 +37,7 @@
       "source": "SUPER GT公式サイト「2027年のSUPER GTカレンダー（予定）を発表」。公式サイト 2026/11/05確認",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（JAF・FIA申請中、変更の可能性あり）。日付は6/18〜19。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "supergt-2027-r4",
@@ -49,7 +49,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "supergt-2027-r5",
@@ -61,7 +61,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "supergt-2027-r6",
@@ -73,7 +73,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "supergt-2027-r7",
@@ -85,7 +85,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "supergt-2027-r8",
@@ -97,7 +97,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "supergt-2027-suzuka1000km",
@@ -109,7 +109,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "SUPER GT通常の8戦とは別の特別戦（GT300のみ）。日付は決勝日。公式では9/4〜5。詳細は後日発表。暫定（JAF・FIA申請中、変更の可能性あり）。",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "taikyu-2027-r1",
@@ -737,7 +737,7 @@
       "source": "公式サイト(にじさんじ) 2026/11/13確認",
       "url": "https://www.nijisanji.jp/events/inui_restart/",
       "note": "OPEN 17:00／START 18:00。当落発表は未発表。シリアルコードはCD盤のみ（デジタル版なし）。抽選期間は変わる場合あり。",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "dates": [
         {
           "kind": "open",
@@ -1328,8 +1328,20 @@
       "source": "ナゴレプ公式サイト「日程&会場」 2026/12/01確認",
       "url": "https://nagorep.com/schedule/",
       "note": "10:00〜17:00。チケット発売は未発表",
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "raden-8thfes-2027",
+      "tabName": "儒烏風亭らでん",
+      "title": "hololive 8th fes. Brand-New Fanfare（らでんは3/12 STAGE1・3/13 Dreams STAGEに出演）",
+      "date": "2027-03-12",
+      "end": "2027-03-13",
+      "place": "幕張メッセ 国際展示場1〜3ホール（千葉県）",
+      "source": "ホロライブ公式サイト 2026/12/10確認",
+      "url": "https://hololivesuperexpo.hololivepro.com/2027/en/fes/cast/",
+      "note": "3/12(金) STAGE1 開場17:00/開演18:30、3/13(土) Dreams STAGE 開場11:30/開演13:00。同時開催 hololive SUPER EXPO 2027（3/12〜14）。",
+      "checkedAt": "2026-12-10"
     }
   ],
-  "checkedAt": "2026-12-09"
+  "checkedAt": "2026-12-10"
 }
