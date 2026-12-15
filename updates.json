@@ -3,6 +3,23 @@
   "version": 1,
   "entries": [
     {
+      "date": "2026-12-15",
+      "summary": "新規2件",
+      "added": [
+        {
+          "title": "Ado's TAKEOVER in Sol's RNG（Roblox内バーチャルコンサート）",
+          "tab": "Ado",
+          "when": "2026/12/26・2027/1/9"
+        },
+        {
+          "title": "ReGLOSS × 豊島園 庭の湯 コラボイベント",
+          "tab": "儒烏風亭らでん",
+          "when": "2026/12/18〜2027/1/17"
+        }
+      ],
+      "changed": []
+    },
+    {
       "date": "2026-12-14",
       "summary": "新規3件・変更10件",
       "added": [
