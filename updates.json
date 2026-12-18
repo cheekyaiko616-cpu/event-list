@@ -3,6 +3,27 @@
   "version": 1,
   "entries": [
     {
+      "date": "2026-12-18",
+      "summary": "変更2件",
+      "added": [],
+      "changed": [
+        {
+          "title": "ReGLOSS AR LIVE「X-ReCHORD」",
+          "tab": "儒烏風亭らでん",
+          "field": "配信チケット販売",
+          "before": "12/29まで販売",
+          "after": "2027/1/5 20:00まで販売（見逃し配信は1/5 23:59まで）"
+        },
+        {
+          "title": "hololive Grand Reception 大阪巡回",
+          "tab": "儒烏風亭らでん",
+          "field": "住所・開館時間",
+          "before": "住所・開館時間の記載なし",
+          "after": "大阪市浪速区難波中2-10-70。平日13:00〜20:30、土日祝10:00〜19:00"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "summary": "変更3件",
       "added": [],
