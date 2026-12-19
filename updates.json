@@ -3,6 +3,28 @@
   "version": 1,
   "entries": [
     {
+      "date": "2026-12-19",
+      "summary": "新規3件",
+      "added": [
+        {
+          "title": "焼津 植物忘年会 -PLANTS BONENKAI-",
+          "tab": "多肉/植物",
+          "when": "2026/12/26〜27"
+        },
+        {
+          "title": "Succulent Party Vol.6（やまはる園芸）",
+          "tab": "多肉/植物",
+          "when": "2027/1/30"
+        },
+        {
+          "title": "Bizarre plants outlet ver.6",
+          "tab": "多肉/植物",
+          "when": "2027/4/4"
+        }
+      ],
+      "changed": []
+    },
+    {
       "date": "2026-12-18",
       "summary": "変更2件",
       "added": [],
