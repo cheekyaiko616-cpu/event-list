@@ -3,6 +3,68 @@
   "version": 1,
   "entries": [
     {
+      "date": "2026-12-25",
+      "summary": "新規8件・変更2件",
+      "added": [
+        {
+          "title": "AGAVE TRAIVE アガベトライブ",
+          "tab": "多肉/植物",
+          "when": "2027/2/21"
+        },
+        {
+          "title": "PLANTS FAMILY in 鈴鹿フラワーパーク",
+          "tab": "多肉/植物",
+          "when": "2027/2/23"
+        },
+        {
+          "title": "Lier.多肉フェスティバル in 静岡 ツインメッセ",
+          "tab": "多肉/植物",
+          "when": "2027/3/8"
+        },
+        {
+          "title": "Lier.多肉フェスティバル in 三重",
+          "tab": "多肉/植物",
+          "when": "2027/3/27"
+        },
+        {
+          "title": "Lier.多肉フェスティバル in 愛知",
+          "tab": "多肉/植物",
+          "when": "2027/3/28"
+        },
+        {
+          "title": "Lier.多肉フェスティバル in 富士宮",
+          "tab": "多肉/植物",
+          "when": "2027/4/17"
+        },
+        {
+          "title": "FUJIYAMA DAYS LITTLE GREEN PARK（2027年春）",
+          "tab": "多肉/植物",
+          "when": "2027/4/17〜4/18"
+        },
+        {
+          "title": "NBgarden Festa in 浜松展示場（2027年4月）",
+          "tab": "多肉/植物",
+          "when": "2027/4/25"
+        }
+      ],
+      "changed": [
+        {
+          "title": "サンタフェ周年祭",
+          "tab": "多肉/植物",
+          "field": "場所",
+          "before": "愛知県（会場未発表）",
+          "after": "愛知県安城市 アンフォーレ"
+        },
+        {
+          "title": "Bizarre plants outlet ver.6",
+          "tab": "多肉/植物",
+          "field": "場所",
+          "before": "三重県津市",
+          "after": "三重県津市 久居アルスプラザ 2Fカルチャールーム1"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "summary": "新規3件",
       "added": [
