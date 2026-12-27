@@ -783,7 +783,7 @@
       "source": "公式サイト(にじさんじ) 2026/12/12確認",
       "url": "https://www.nijisanji.jp/events/inui_restart/",
       "note": "OPEN 17:00／START 18:00。ゲスト:星街すいせい・伊波ライ、ダンサー:風楽奏斗・倉持めると。当落発表は未発表。",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "dates": [
         {
           "kind": "open",
@@ -1380,7 +1380,7 @@
       "source": "ナゴレプ公式サイト「日程&会場」 2026/12/01確認",
       "url": "https://nagorep.com/schedule/",
       "note": "10:00〜17:00。チケット発売は未発表",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "address": "愛知県名古屋市港区金城ふ頭2丁目2"
     },
     {
@@ -1393,7 +1393,7 @@
       "source": "ホロライブ公式サイト 2026/12/10確認",
       "url": "https://hololivesuperexpo.hololivepro.com/2027/en/fes/cast/",
       "note": "3/12(金) STAGE1 開場17:00/開演18:30、3/13(土) Dreams STAGE 開場11:30/開演13:00。同時開催 hololive SUPER EXPO 2027（3/12〜14）。",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-27"
     },
     {
       "id": "supergt-2027-test1",
@@ -2188,5 +2188,5 @@
       "checkedAt": "2026-12-25"
     }
   ],
-  "checkedAt": "2026-12-26"
+  "checkedAt": "2026-12-27"
 }
