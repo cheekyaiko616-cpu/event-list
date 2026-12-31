@@ -3,6 +3,71 @@
   "version": 1,
   "entries": [
     {
+      "date": "2026-12-31",
+      "summary": "新規3件・変更6件",
+      "added": [
+        {
+          "title": "伊木山ガーデンFES 2027",
+          "tab": "多肉/植物",
+          "when": "2027/01/03"
+        },
+        {
+          "title": "第五回 珍奇植物フェア",
+          "tab": "多肉/植物",
+          "when": "2027/02/27"
+        },
+        {
+          "title": "多肉とみどりのマルシェ in フラリエ（2027年3月）",
+          "tab": "多肉/植物",
+          "when": "2027/03/20〜03/22"
+        }
+      ],
+      "changed": [
+        {
+          "title": "Adoの歌ってみたツアー2027 東京",
+          "tab": "Ado",
+          "field": "申込期間",
+          "before": "一般発売は未発表",
+          "after": "一般発売 12/26 10:00〜"
+        },
+        {
+          "title": "Adoの歌ってみたツアー2027 大阪",
+          "tab": "Ado",
+          "field": "申込期間",
+          "before": "一般発売は未発表",
+          "after": "一般発売 12/26 10:00〜"
+        },
+        {
+          "title": "Adoの歌ってみたツアー2027 愛知",
+          "tab": "Ado",
+          "field": "申込期間",
+          "before": "一般発売は未発表",
+          "after": "一般発売 12/26 10:00〜"
+        },
+        {
+          "title": "Ado STADIUM LIVE 2026『Ao』",
+          "tab": "Ado",
+          "field": "公演名",
+          "before": "Ado STADIUM LIVE 2026",
+          "after": "Ado STADIUM LIVE 2026『Ao』"
+        },
+        {
+          "title": "第2回 PLANTS FAMILY 名古屋ラウンド",
+          "tab": "多肉/植物",
+          "field": "時間",
+          "before": "9:00〜16:00",
+          "after": "10:00〜16:00"
+        },
+        {
+          "title": "第3回 ゆるっと多肉マルシェ",
+          "tab": "多肉/植物",
+          "field": "会場",
+          "before": "三重県（会場未発表）",
+          "after": "FUJIHUB（三重県いなべ市）"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "summary": "新規1件",
       "added": [

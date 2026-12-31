@@ -1,7 +1,7 @@
 {
   "app": "event-cho-feed",
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-31",
   "items": [
     {
       "id": "supergt-2027-r1",
@@ -13,7 +13,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-r2",
@@ -25,7 +25,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-r3",
@@ -37,7 +37,7 @@
       "source": "SUPER GT公式サイト「2027年のSUPER GTカレンダー（予定）を発表」。公式サイト 2026/11/05確認",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（JAF・FIA申請中、変更の可能性あり）。日付は6/18〜19。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-r4",
@@ -49,7 +49,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-r5",
@@ -61,7 +61,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-r6",
@@ -73,7 +73,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-r7",
@@ -85,7 +85,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-r8",
@@ -97,7 +97,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "暫定（FIA・JAF承認待ち、変更の可能性あり）。日付は決勝日。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-suzuka1000km",
@@ -109,7 +109,7 @@
       "source": "公式サイト 2026/11/22確認（予定・JAF/FIA申請中）",
       "url": "https://supergt.net/en/news_race_report/2027-super-gt-calendar-planned-announced",
       "note": "SUPER GT通常の8戦とは別の特別戦（GT300のみ）。日付は決勝日。公式では9/4〜5。詳細は後日発表。暫定（JAF・FIA申請中、変更の可能性あり）。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "taikyu-2027-r1",
@@ -205,7 +205,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "wec-2027-r2",
@@ -217,7 +217,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "wec-2027-r3",
@@ -229,7 +229,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "wec-2027-r4",
@@ -241,7 +241,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "wec-2027-r5",
@@ -253,7 +253,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "wec-2027-r6",
@@ -265,7 +265,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "wec-2027-r7",
@@ -277,7 +277,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "wec-2027-r8",
@@ -289,7 +289,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "wec-2027-r9",
@@ -301,7 +301,7 @@
       "source": "FIA WEC公式サイト「2027年カレンダー」(2026/06/12発表)。10/24確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "nagorep-2026",
@@ -332,7 +332,7 @@
       "source": "公式サイト(レップジャパン) 2026/11/05確認",
       "url": "https://www.rep-japan.co.jp/jrs/JRS2018/",
       "note": "10:00〜17:00。前売券は発売中（ぴあ・ローチケ）。前売大人1,400円。",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "address": "静岡市駿河区曲金3丁目1-10",
       "lat": 34.97168,
       "lon": 138.406582
@@ -359,10 +359,10 @@
       "date": "2027-01-10",
       "end": "2027-01-11",
       "place": "有明アリーナ",
-      "source": "公式（クラウドナイン・ローソンチケット）2026/12/11確認",
-      "url": "https://cloud9pro.co.jp/news/p/17209/",
-      "note": "1日目は開場15:30・開演17:00、2日目は開場14:30・開演16:00。一般発売は公式で未発表（12/21時点で見つからず）。10/20〜の先行の当落・入金は報道ベースで公式未確認。12/8〜15の先行は所属事務所(クラウドナイン)公式で確認。",
-      "checkedAt": "2026-12-30",
+      "source": "公式（クラウドナイン）2026/12/31確認",
+      "url": "https://cloud9pro.co.jp/news/p/17477/",
+      "note": "1日目は開場15:30・開演17:00、2日目は開場14:30・開演16:00。一般発売は12/26 10:00〜（ローソンチケット。名古屋はぴあ・e+も）。10/20〜の先行の当落・入金は報道ベースで公式未確認。12/8〜15の先行は所属事務所(クラウドナイン)公式で確認。",
+      "checkedAt": "2026-12-31",
       "dates": [
         {
           "kind": "open",
@@ -393,6 +393,11 @@
           "kind": "close",
           "date": "2026-12-15",
           "note": "同先行 23:59まで"
+        },
+        {
+          "kind": "open",
+          "date": "2026-12-26",
+          "note": "一般発売 10:00〜（ローソンチケット）"
         }
       ],
       "address": "東京都江東区有明1丁目11番1号",
@@ -406,10 +411,10 @@
       "date": "2027-01-30",
       "end": "2027-01-31",
       "place": "Asueアリーナ大阪",
-      "source": "公式（クラウドナイン・ローソンチケット）2026/12/11確認",
-      "url": "https://cloud9pro.co.jp/news/p/17209/",
-      "note": "1日目は開場15:30・開演17:00、2日目は開場14:30・開演16:00。一般発売は公式で未発表（12/21時点で見つからず）。10/20〜の先行の当落・入金は報道ベースで公式未確認。12/8〜15の先行は所属事務所(クラウドナイン)公式で確認。",
-      "checkedAt": "2026-12-30",
+      "source": "公式（クラウドナイン）2026/12/31確認",
+      "url": "https://cloud9pro.co.jp/news/p/17477/",
+      "note": "1日目は開場15:30・開演17:00、2日目は開場14:30・開演16:00。一般発売は12/26 10:00〜（ローソンチケット。名古屋はぴあ・e+も）。10/20〜の先行の当落・入金は報道ベースで公式未確認。12/8〜15の先行は所属事務所(クラウドナイン)公式で確認。",
+      "checkedAt": "2026-12-31",
       "dates": [
         {
           "kind": "open",
@@ -440,6 +445,11 @@
           "kind": "close",
           "date": "2026-12-15",
           "note": "同先行 23:59まで"
+        },
+        {
+          "kind": "open",
+          "date": "2026-12-26",
+          "note": "一般発売 10:00〜（ローソンチケット）"
         }
       ],
       "address": "大阪府大阪市港区田中3-1",
@@ -453,10 +463,10 @@
       "date": "2027-02-27",
       "end": "2027-02-28",
       "place": "ポートメッセなごや 第1展示館",
-      "source": "公式（クラウドナイン・ローソンチケット）2026/12/11確認",
-      "url": "https://cloud9pro.co.jp/news/p/17209/",
-      "note": "1日目は開場15:30・開演17:00、2日目は開場14:30・開演16:00。一般発売は公式で未発表（12/21時点で見つからず）。10/20〜の先行の当落・入金は報道ベースで公式未確認。12/8〜15の先行は所属事務所(クラウドナイン)公式で確認。",
-      "checkedAt": "2026-12-30",
+      "source": "公式（クラウドナイン）2026/12/31確認",
+      "url": "https://cloud9pro.co.jp/news/p/17477/",
+      "note": "1日目は開場15:30・開演17:00、2日目は開場14:30・開演16:00。一般発売は12/26 10:00〜（ローソンチケット。名古屋はぴあ・e+も）。10/20〜の先行の当落・入金は報道ベースで公式未確認。12/8〜15の先行は所属事務所(クラウドナイン)公式で確認。",
+      "checkedAt": "2026-12-31",
       "dates": [
         {
           "kind": "open",
@@ -487,6 +497,11 @@
           "kind": "close",
           "date": "2026-12-15",
           "note": "同先行 23:59まで"
+        },
+        {
+          "kind": "open",
+          "date": "2026-12-26",
+          "note": "一般発売 10:00〜（ローソンチケット）"
         }
       ],
       "address": "愛知県名古屋市港区金城ふ頭2-2",
@@ -688,14 +703,14 @@
     {
       "id": "ado-stadium-2026",
       "tabName": "Ado",
-      "title": "Ado STADIUM LIVE 2026",
+      "title": "Ado STADIUM LIVE 2026『Ao』",
       "date": "2026-07-04",
       "end": "2026-07-05",
       "place": "日産スタジアム（神奈川）",
-      "source": "Ado公式サイト（ユニバーサルミュージック）2025/11/23発表。10/24確認",
-      "url": "https://www.universal-music.co.jp/ado/news/2025-11-23/",
-      "note": "タイトルは発表時点で「後日発表」",
-      "checkedAt": "2026-12-11"
+      "source": "Ado公式サイト（ユニバーサルミュージック）2026/12/31確認",
+      "url": "https://www.universal-music.co.jp/ado/news/",
+      "note": "公演は終了。LIVE Blu-ray・DVDは2027/2/24発売、劇場上映も決定（公式ニュース一覧の見出しで確認）",
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "jrs-summer-2026",
@@ -1170,8 +1185,8 @@
       "place": "愛知県名古屋市 久屋大通庭園フラリエ",
       "source": "第三者サイト(nextmeet)の情報・公式未確認 2026/12/14確認",
       "url": "https://nextmeet.app/e/9r8TkPqwlobI9CMWYWBi",
-      "note": "日程・会場は第三者サイトの掲載。9:00〜16:00、入場無料。雨天決行・荒天中止。",
-      "checkedAt": "2026-12-21",
+      "note": "日程・会場は第三者サイトの掲載。10:00〜16:00（会場フラリエ公式）、入場無料。雨天決行・荒天中止。",
+      "checkedAt": "2026-12-31",
       "lat": 35.160655,
       "lon": 136.908961,
       "address": "愛知県名古屋市中区大須4-4-1"
@@ -1231,7 +1246,7 @@
       "source": "公式サイト(レップジャパン) 2026/11/05確認",
       "url": "https://www.rep-japan.co.jp/jrs/centrair/",
       "note": "10:00〜17:00。公式ページに2027年と明記。前売券は発売中（ぴあ・ローチケ）。",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "dates": [],
       "lat": 34.856297,
       "lon": 136.821709,
@@ -1262,7 +1277,7 @@
       "source": "ホロライブ公式 2026/11/7確認（出演者欄にReGLOSSとあり、らでんさん個人の記載は確認できず）",
       "url": "https://hololive.hololivepro.com/news/20261020-02-85/",
       "note": "2日間開催(1/9・10)。ReGLOSSはDAY1。",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-31",
       "lat": 35.464577,
       "lon": 139.630633,
       "address": "神奈川県横浜市西区みなとみらい6-2-14"
@@ -1301,7 +1316,7 @@
       "source": "公式サイト(fiawec.com 2027カレンダー記事) 2026/11/08確認",
       "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
       "note": "第1戦の直前。記事本文の表のみに記載。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "jusai-10th-20270320",
@@ -1313,7 +1328,7 @@
       "source": "樹祭公式サイト(jusai.link) 2026/12/12確認",
       "url": "https://jusai.link/",
       "note": "3/20 9:00〜17:00、3/21 10:00〜16:00。入場800円（3/21は500円分の金券付き）。3/20の9〜10時の先行入場は1,500円（第三者サイトnextmeetの情報・公式未確認）。",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-31",
       "address": "愛知県名古屋市千種区吹上二丁目6番3号",
       "lat": 35.158637,
       "lon": 136.927683
@@ -1368,7 +1383,7 @@
       "source": "ホロライブ公式ニュース(2026/11/24発表) 2026/11/27確認",
       "url": "https://hololive.hololivepro.com/en/news/20261124-01-249/",
       "note": "出演6名の1人。KKTIXで先行券NT$430(11/23〜11/30)、一般NT$480(12/1〜)。日によって事前予約が必要。",
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "nagorep-2027-spring",
@@ -1380,7 +1395,7 @@
       "source": "ナゴレプ公式サイト「日程&会場」 2026/12/01確認",
       "url": "https://nagorep.com/schedule/",
       "note": "10:00〜17:00。チケット発売は未発表",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "address": "愛知県名古屋市港区金城ふ頭2丁目2"
     },
     {
@@ -1405,7 +1420,7 @@
       "source": "SUPER GT公式サイト 2026/12/11確認",
       "url": "https://supergt.net/en/news_race_report/two-official-test-sessions-to-be-held-in-march-for-the-super-gt-2027",
       "note": "公式テスト。詳細は後日、各サーキットから発表。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "supergt-2027-test2",
@@ -1417,7 +1432,7 @@
       "source": "SUPER GT公式サイト 2026/12/11確認",
       "url": "https://supergt.net/en/news_race_report/two-official-test-sessions-to-be-held-in-march-for-the-super-gt-2027",
       "note": "公式テスト。詳細は後日、各サーキットから発表。",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "junglehunter-nagoya-20261213",
@@ -1442,7 +1457,7 @@
       "source": "ジャングルハンター公式サイト 2026/12/11確認",
       "url": "https://nagatukasa.wixsite.com/junglehunter/n29",
       "note": "11:00〜17:00。先行入場2,000円／一般1,500円／15時以降1,000円、中学生未満無料。当日券のみ。",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-31",
       "address": "愛知県名古屋市港区金城ふ頭2丁目2"
     },
     {
@@ -1509,8 +1524,8 @@
       "place": "名古屋造形大学 名城公園キャンパス ギャラリースペース（愛知県名古屋市）",
       "source": "第三者サイト（nextmeet）2026/12/16確認",
       "url": "https://nextmeet.app/e/MncDrydIHw6HAllu7WaM",
-      "note": "日程・会場は第三者サイトの掲載。10:00〜16:00、屋内外で開催。出店者は2027年初めに発表予定。",
-      "checkedAt": "2026-12-21",
+      "note": "日程は第三者サイトで一致。会場は別の掲載で「会場未定」とあり、変更の可能性あり。10:00〜16:00（nextmeet）。",
+      "checkedAt": "2026-12-31",
       "address": "愛知県名古屋市北区名城2-4-1"
     },
     {
@@ -1559,11 +1574,12 @@
       "title": "第3回 ゆるっと多肉マルシェ",
       "date": "2027-01-16",
       "end": "",
-      "place": "三重県（会場未発表）",
+      "place": "FUJIHUB（三重県いなべ市）",
       "source": "第三者サイト（アガベイベントナビ）2026/12/11確認",
       "url": "https://agave-navi.com/events/yurutto-taniku-marche-3rd-2027-01.html",
-      "note": "日程・会場は第三者サイトの掲載。会場は未発表。",
-      "checkedAt": "2026-12-21"
+      "note": "日程・会場は第三者サイトの掲載（公式未確認）。10:00〜15:00。主催は多肉のしずく。",
+      "checkedAt": "2026-12-31",
+      "address": "三重県いなべ市大安町鍋坂2366-1"
     },
     {
       "id": "ueshisai-hatsuuri-hamamatsu-20270109",
@@ -1599,7 +1615,7 @@
       "source": "会場(フラリエ)公式サイト 2026/12/21確認",
       "url": "https://www.flarie.jp/news/event/january-events.html",
       "note": "12:00〜17:00。古着のフリーマーケット。入場料は未確認。",
-      "checkedAt": "2026-12-21"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "taro-market-ichinomiya-20261225",
@@ -1649,7 +1665,7 @@
       "source": "主催者公式サイト 2026/12/12確認",
       "url": "https://blackout-bega.com/news/archives/art/00124.html",
       "note": "館名と時間は未掲載。",
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "nagorep-2027-autumn",
@@ -1686,7 +1702,7 @@
       "source": "樹祭公式サイト(jusai.link) 2026/12/12確認",
       "url": "https://jusai.link/",
       "note": "9:00〜17:00（最終日は15:00まで）。料金は未掲載。",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-31",
       "address": "愛知県名古屋市港区金城ふ頭2-2",
       "lat": 35.04868,
       "lon": 136.843512
@@ -1776,14 +1792,14 @@
     {
       "id": "nagoya-antique-market-20270424",
       "tabName": "古着",
-      "title": "名古屋アンティークマーケット（2027年4月）",
+      "title": "第20回 名古屋アンティークマーケット（2027年4月）",
       "date": "2027-04-24",
       "end": "2027-04-25",
-      "place": "東別院(名古屋市中区橘2-8-55)ほか西別院",
-      "source": "第三者サイト(出店者ANTIQUE LEAVES)の情報・公式未確認 2026/12/13確認",
-      "url": "https://antique-leaves.com/?pid=149270758",
-      "note": "開催予定。日程・会場は変わる場合あり。時間・料金は未確認。",
-      "checkedAt": "2026-12-21",
+      "place": "東別院(名古屋市中区橘2-8-55)＋西別院(おもちゃテーマ)",
+      "source": "公式サイト 2026/12/31確認",
+      "url": "https://nagoya-antique-market.jp/",
+      "note": "当日券1day 1,300円、アーリー2days 2,200円。12/25に出店者募集開始。時間は公式トップに記載なし。",
+      "checkedAt": "2026-12-31",
       "address": "愛知県名古屋市中区橘2-8-55",
       "lat": 35.151737,
       "lon": 136.902449
@@ -1925,7 +1941,7 @@
       "source": "ホロライブ公式ニュース・イベント公式サイト 2026/12/18確認",
       "url": "https://hololive.hololivepro.com/news/20261124-01-423/",
       "note": "全67名参加の展示。1/18は展示替えで休場。らでんのオープニングシアター出演は1/8〜15（イベント公式サイト）。 前半1/8〜17・後半1/19〜31で一部の展示が異なる。開館10:00〜19:00(初日・土日祝)、平日13:00〜20:30、最終日17:00まで。最終入場は閉場30分前。状況により中止・内容変更あり。",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-31",
       "address": "大阪府大阪市浪速区難波中2-10-70"
     },
     {
@@ -2097,11 +2113,12 @@
       "title": "AGAVE TRAIVE アガベトライブ",
       "date": "2027-02-21",
       "end": "",
-      "place": "三重県松阪市 フリースペースはなの樹",
+      "place": "三重県松阪市 フリースペースはなの樹（まなび野森内）",
       "source": "第三者サイト（アガベイベントナビ）2026/12/25確認・公式未確認",
       "url": "https://agave-navi.com/events/agave-traive-matsusaka-2027-02.html",
-      "note": "日程・会場は第三者サイトの掲載。詳細・公式は未確認",
-      "checkedAt": "2026-12-25"
+      "note": "日程・会場は第三者サイトの掲載。主催はかいこんにんげん。時間は未定。公式は未確認",
+      "checkedAt": "2026-12-31",
+      "address": "三重県松阪市石津町461"
     },
     {
       "id": "plants-family-suzuka-20270223",
@@ -2121,11 +2138,11 @@
       "title": "Lier.多肉フェスティバル in 静岡 ツインメッセ",
       "date": "2027-03-08",
       "end": "",
-      "place": "静岡県 ツインメッセ静岡",
+      "place": "静岡県 ツインメッセ静岡 西館",
       "source": "第三者サイト（アガベイベントナビ）2026/12/25確認・公式未確認",
       "url": "https://agave-navi.com/events/lier-taniku-festival-shizuoka-twinmesse-2027-03.html",
       "note": "日程・会場は第三者サイトの掲載。詳細・公式は未確認",
-      "checkedAt": "2026-12-25"
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "lier-taniku-mie-20270327",
@@ -2197,9 +2214,48 @@
       "source": "公式サイト(ホロライブ) 2026/12/29確認",
       "url": "https://hololivepro.com/news/20261228-%E3%80%8C%E5%84%92%E7%83%8F%E9%A2%A8%E4%BA%AD%E3%82%89%E3%81%A7%E3%82%93%E3%80%8D2027%E5%B9%B42%E6%9C%887%E6%97%A5%E3%81%AB%E6%9D%B1%E4%BA%AC%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%81%AB/",
       "note": "第1部 開場11:30/開演12:00、第2部 開場14:30/開演15:00。現地観覧6,600円(全席指定)。1次先行 12/28 22:00〜1/5 23:59(当落 1/9〜11)、2次先行 1/9〜1/17(当落 1/21〜23)、一般発売 1/31 10:00〜。常設展の入場券は別途必要。",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "address": "東京都台東区上野公園13-9"
+    },
+    {
+      "id": "igiyama-fes-kakamigahara-20270103",
+      "tabName": "多肉/植物",
+      "title": "伊木山ガーデンFES 2027",
+      "date": "2027-01-03",
+      "end": "",
+      "place": "岐阜県各務原市 伊木山ガーデン",
+      "source": "第三者サイト（アガベイベントナビ）2026/12/31確認・公式未確認",
+      "url": "https://agave-navi.com/events/igiyama-fes-kakamigahara-2027-01.html",
+      "note": "日程・会場は第三者サイトの掲載。10:00〜14:00（入場順抽選9:30）。主催O's plants。約10組出店。",
+      "checkedAt": "2026-12-31",
+      "address": "岐阜県各務原市鵜沼丸子町3-15"
+    },
+    {
+      "id": "chinki-shokubutsu-fair-5th-nisshin-20270227",
+      "tabName": "多肉/植物",
+      "title": "第五回 珍奇植物フェア",
+      "date": "2027-02-27",
+      "end": "",
+      "place": "愛知県日進市 ナゴヤハウジングセンター日進梅森会場",
+      "source": "第三者サイト（アガベイベントナビ）2026/12/31確認・公式未確認",
+      "url": "https://agave-navi.com/events/chinki-shokubutsu-fair-5th-nisshin-2027.html",
+      "note": "日程・会場は第三者サイトの掲載。10:00〜15:00。主催カクタスレイズ。",
+      "checkedAt": "2026-12-31",
+      "address": "愛知県日進市梅森町西田面15"
+    },
+    {
+      "id": "taniku-midori-marche-flarie-20270320",
+      "tabName": "多肉/植物",
+      "title": "多肉とみどりのマルシェ in フラリエ（2027年3月）",
+      "date": "2027-03-20",
+      "end": "2027-03-22",
+      "place": "愛知県名古屋市 久屋大通庭園フラリエ",
+      "source": "第三者サイト（アガベイベントナビ）2026/12/31確認・公式未確認",
+      "url": "https://agave-navi.com/events/taniku-midori-marche-flarie-2027-03.html",
+      "note": "日程・会場は第三者サイトの掲載。時間・料金は主催者の発表待ち。",
+      "checkedAt": "2026-12-31",
+      "address": "愛知県名古屋市中区大須4-4-1"
     }
   ],
-  "checkedAt": "2026-12-30"
+  "checkedAt": "2026-12-31"
 }
